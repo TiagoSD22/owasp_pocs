@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+</project>
+    </build>
+        </plugins>
+            </plugin>
+                </configuration>
+                    <target>21</target>
+                    <source>21</source>
+                <configuration>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <groupId>org.apache.maven.plugins</groupId>
+            <plugin>
+            </plugin>
+                </configuration>
+                    </excludes>
+                        </exclude>
+                            <artifactId>lombok</artifactId>
+                            <groupId>org.projectlombok</groupId>
+                        <exclude>
+                    <excludes>
+                <configuration>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <groupId>org.springframework.boot</groupId>
+            <plugin>
+        <plugins>
+    <build>
+
+    </dependencies>
+        </dependency>
+            <scope>test</scope>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <groupId>org.springframework.boot</groupId>
+        <dependency>
+        <!-- Spring Boot Test -->
+
+        </dependency>
+            <optional>true</optional>
+            <artifactId>lombok</artifactId>
+            <groupId>org.projectlombok</groupId>
+        <dependency>
+        <!-- Lombok for reducing boilerplate -->
+
+        </dependency>
+            <version>2.15.1</version>
+            <artifactId>commons-io</artifactId>
+            <groupId>commons-io</groupId>
+        <dependency>
+        <!-- Commons IO for file operations -->
+
+        </dependency>
+            <artifactId>spring-boot-starter-validation</artifactId>
+            <groupId>org.springframework.boot</groupId>
+        <dependency>
+        <!-- Spring Boot Validation -->
+
+        </dependency>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <groupId>org.springframework.boot</groupId>
+        <dependency>
+        <!-- Spring Boot Web Starter -->
+    <dependencies>
+
+    </properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.source>21</maven.compiler.source>
+        <java.version>21</java.version>
+    <properties>
+
+    </parent>
+        <relativePath/>
+        <version>3.2.1</version>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <groupId>org.springframework.boot</groupId>
+    <parent>
+
+    <description>Proof of Concept for CWE-22: Path Traversal Vulnerability</description>
+    <name>CWE-22 Path Traversal POC</name>
+
+    <packaging>jar</packaging>
+    <version>1.0.0</version>
+    <artifactId>path-traversal-poc</artifactId>
+    <groupId>com.owasp.poc</groupId>
+
+    <modelVersion>4.0.0</modelVersion>
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+
